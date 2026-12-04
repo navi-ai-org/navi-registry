@@ -1,6 +1,6 @@
 {
-  "version": 65,
-  "updated_at": "2026-09-30T14:24:31Z",
+  "version": 66,
+  "updated_at": "2026-12-04T16:31:19Z",
   "coverage": {
     "models_total": 625,
     "models_with_pricing": 531,
@@ -14,9 +14,9 @@
     "models_with_ref": 625,
     "canonical_models": 464,
     "models_by_status": {
-      "active": 618,
+      "active": 579,
       "deprecated": 0,
-      "removed": 1,
+      "removed": 40,
       "preview": 6
     }
   },
@@ -1989,17 +1989,17 @@
     },
     "opencode": {
       "file": "providers/opencode.json",
-      "sha256": "f501155a09e1d534610c6cd95fbcf5e58627eba1cf9147d549c48002aaaad31c",
+      "sha256": "9116d5a85614ab5251270af223ce6bde7cb202a3447e30b08d8da470177e2638",
       "model_count": 68
     },
     "opencode-go": {
       "file": "providers/opencode-go.json",
-      "sha256": "d9eccf9538a0a8acedbfb9281c1a8a160b1fd4846fa74b9c6679d97ef320e349",
+      "sha256": "040573395bbf80dabbfffc4ad41a07cfee51e31221a0a027d01a5df463073dd7",
       "model_count": 37
     },
     "openrouter": {
       "file": "providers/openrouter.json",
-      "sha256": "63e18928dd090d13fc26fddaef25671e039b85d71dbbc1220f8899e9d65f0101",
+      "sha256": "26d9b5e7cbef392df7a3b181c45a98af983b85d7ff0bf5a4697fec7c839c3ff8",
       "model_count": 20
     },
     "stepfun": {
