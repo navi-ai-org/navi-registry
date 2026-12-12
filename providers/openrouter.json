@@ -23,7 +23,8 @@
         "input_per_1m": 3.0,
         "output_per_1m": 15.0,
         "currency": "USD"
-      }
+      },
+      "status": "removed"
     },
     {
       "ref": "gpt-5.6-terra",
@@ -77,7 +78,8 @@
         "input_per_1m": 1.25,
         "output_per_1m": 10.0,
         "currency": "USD"
-      }
+      },
+      "status": "removed"
     },
     {
       "ref": "gemini-2.5-flash",
@@ -87,7 +89,8 @@
         "input_per_1m": 0.3,
         "output_per_1m": 2.5,
         "currency": "USD"
-      }
+      },
+      "status": "removed"
     },
     {
       "ref": "grok-4.7",
@@ -159,7 +162,8 @@
         "input_per_1m": 2.0,
         "output_per_1m": 6.0,
         "currency": "USD"
-      }
+      },
+      "status": "removed"
     },
     {
       "ref": "qwen3-coder",
@@ -177,7 +181,8 @@
         "input_per_1m": 0.455,
         "output_per_1m": 1.82,
         "currency": "USD"
-      }
+      },
+      "status": "removed"
     },
     {
       "ref": "qwen3-32b",
@@ -226,7 +231,8 @@
         "input_per_1m": 0.57,
         "output_per_1m": 2.3,
         "currency": "USD"
-      }
+      },
+      "status": "removed"
     }
   ],
   "defaults": {
